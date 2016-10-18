@@ -1,0 +1,3 @@
+Welcome to the CS461_Project Blog wiki!
+
+This is the weekly blog from Oct.10,2016 to Oct.16,2016. It late for this time and I will update on time in the future. From the beginning of this term, we choice the project, converse with user, understand the project. For the last week, our team following the plan and we done the good problem statement. Next week, it should have some new quest of come out, we will following that. I think the first term will be more focus on the document and done the all prepare working. Our team will cooperate well.
